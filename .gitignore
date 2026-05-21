@@ -31,3 +31,4 @@ middleware/test/utests/build
 # Build artifacts
 abrsim/abrsim
 simnet/simnet/simnet
+.file_activity_report.json
